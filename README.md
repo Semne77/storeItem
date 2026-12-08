@@ -1,6 +1,6 @@
 # storeItem
 
-An iPhone app for keeping a separate shopping list for each store you visit. Jot items down in a quick note, send them to a store, and open that store's list when you get there.
+An iPhone app for keeping a separate shopping list for each store you visit. I build this app becasue I got tired of forgeting to by important  ingredients for meal prep, and apple notes were just not convenient for me. Write items in a quick note, send them to a store, and open that store's list when you get there.
 
 I built it end to end: the mobile app, the REST API behind it, and the deployment.
 
